@@ -1,5 +1,6 @@
 import torch.nn as nn
-    
+import torch
+torch.set_default_dtype(torch.float32)
 
 class MultimodalFcClassifier(nn.Module):
     def __init__(self, f_in, num_classes, multimodal_ae_model, dropout=0.0, layers=3, hidden_units=100):
@@ -14,7 +15,12 @@ class MultimodalFcClassifier(nn.Module):
         elif layers == 3:
             self.fc1 = nn.Linear(f_in, hidden_units, bias=True)
             self.fc2 = nn.Linear(hidden_units, hidden_units, bias=True)
-            self.fc3 = nn.Linear(hidden_units, num_classes, bias=True)
+            # self.fc3 = nn.Linear(hidden_units, num_classes, bias=True)
+
+            if hidden_units is None or num_classes is None:
+                raise ValueError("hidden_units and num_classes must not be None")
+
+        self.fc3 = nn.Linear(hidden_units, num_classes)
 
         self.relu = nn.ReLU()
         self.dropout = nn.Dropout(dropout)
