@@ -1,0 +1,1139 @@
+{
+  "root": "C:\\Users\\User\\Desktop\\clean_start\\mm-fit",
+  "sessions": [
+    {
+      "id": "w00",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w00\\w00_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w00\\w00_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w00\\w00_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w00\\w00_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w00\\w00_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w00\\w00_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w00\\w00_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w00\\w00_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w00\\w00_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          220297,
+          5
+        ],
+        "sw_l_gyr": [
+          220297,
+          5
+        ],
+        "sw_r_acc": [
+          222395,
+          5
+        ],
+        "sw_r_gyr": [
+          222395,
+          5
+        ],
+        "sp_r_acc": [
+          462867,
+          5
+        ],
+        "sp_r_gyr": [
+          462866,
+          5
+        ],
+        "eb_l_acc": [
+          195502,
+          5
+        ],
+        "eb_l_gyr": [
+          195502,
+          5
+        ],
+        "pose_3d": [
+          3,
+          63918,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w00\\w00_labels.csv"
+    },
+    {
+      "id": "w01",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w01\\w01_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w01\\w01_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w01\\w01_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w01\\w01_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w01\\w01_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w01\\w01_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w01\\w01_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w01\\w01_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w01\\w01_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          254017,
+          5
+        ],
+        "sw_l_gyr": [
+          254017,
+          5
+        ],
+        "sw_r_acc": [
+          256433,
+          5
+        ],
+        "sw_r_gyr": [
+          256433,
+          5
+        ],
+        "sp_r_acc": [
+          521437,
+          5
+        ],
+        "sp_r_gyr": [
+          521437,
+          5
+        ],
+        "eb_l_acc": [
+          206519,
+          5
+        ],
+        "eb_l_gyr": [
+          206519,
+          5
+        ],
+        "pose_3d": [
+          3,
+          73183,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w01\\w01_labels.csv"
+    },
+    {
+      "id": "w02",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w02\\w02_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w02\\w02_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w02\\w02_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w02\\w02_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w02\\w02_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w02\\w02_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w02\\w02_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w02\\w02_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w02\\w02_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          254580,
+          5
+        ],
+        "sw_l_gyr": [
+          254580,
+          5
+        ],
+        "sw_r_acc": [
+          256997,
+          5
+        ],
+        "sw_r_gyr": [
+          256997,
+          5
+        ],
+        "sp_r_acc": [
+          517948,
+          5
+        ],
+        "sp_r_gyr": [
+          517914,
+          5
+        ],
+        "eb_l_acc": [
+          218961,
+          5
+        ],
+        "eb_l_gyr": [
+          218961,
+          5
+        ],
+        "pose_3d": [
+          3,
+          73546,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w02\\w02_labels.csv"
+    },
+    {
+      "id": "w03",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w03\\w03_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w03\\w03_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w03\\w03_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w03\\w03_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w03\\w03_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w03\\w03_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w03\\w03_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w03\\w03_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w03\\w03_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          218332,
+          5
+        ],
+        "sw_l_gyr": [
+          218332,
+          5
+        ],
+        "sw_r_acc": [
+          220411,
+          5
+        ],
+        "sw_r_gyr": [
+          220411,
+          5
+        ],
+        "sp_r_acc": [
+          459029,
+          5
+        ],
+        "sp_r_gyr": [
+          459029,
+          5
+        ],
+        "eb_l_acc": [
+          181023,
+          5
+        ],
+        "eb_l_gyr": [
+          181023,
+          5
+        ],
+        "pose_3d": [
+          3,
+          62383,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w03\\w03_labels.csv"
+    },
+    {
+      "id": "w04",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w04\\w04_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w04\\w04_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w04\\w04_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w04\\w04_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w04\\w04_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w04\\w04_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w04\\w04_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w04\\w04_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w04\\w04_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          202165,
+          5
+        ],
+        "sw_l_gyr": [
+          202165,
+          5
+        ],
+        "sw_r_acc": [
+          204086,
+          5
+        ],
+        "sw_r_gyr": [
+          204085,
+          5
+        ],
+        "sp_r_acc": [
+          440019,
+          5
+        ],
+        "sp_r_gyr": [
+          440019,
+          5
+        ],
+        "eb_l_acc": [
+          156924,
+          5
+        ],
+        "eb_l_gyr": [
+          156924,
+          5
+        ],
+        "pose_3d": [
+          3,
+          56130,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w04\\w04_labels.csv"
+    },
+    {
+      "id": "w05",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w05\\w05_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w05\\w05_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w05\\w05_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w05\\w05_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w05\\w05_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w05\\w05_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w05\\w05_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w05\\w05_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w05\\w05_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          197665,
+          5
+        ],
+        "sw_l_gyr": [
+          197665,
+          5
+        ],
+        "sw_r_acc": [
+          199547,
+          5
+        ],
+        "sw_r_gyr": [
+          199547,
+          5
+        ],
+        "sp_r_acc": [
+          408450,
+          5
+        ],
+        "sp_r_gyr": [
+          408449,
+          5
+        ],
+        "eb_l_acc": [
+          156681,
+          5
+        ],
+        "eb_l_gyr": [
+          156681,
+          5
+        ],
+        "pose_3d": [
+          3,
+          57157,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w05\\w05_labels.csv"
+    },
+    {
+      "id": "w06",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w06\\w06_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w06\\w06_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w06\\w06_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w06\\w06_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w06\\w06_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w06\\w06_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w06\\w06_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w06\\w06_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w06\\w06_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          188817,
+          5
+        ],
+        "sw_l_gyr": [
+          188817,
+          5
+        ],
+        "sw_r_acc": [
+          190610,
+          5
+        ],
+        "sw_r_gyr": [
+          190610,
+          5
+        ],
+        "sp_r_acc": [
+          398698,
+          5
+        ],
+        "sp_r_gyr": [
+          398699,
+          5
+        ],
+        "eb_l_acc": [
+          140923,
+          5
+        ],
+        "eb_l_gyr": [
+          140923,
+          5
+        ],
+        "pose_3d": [
+          3,
+          54027,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w06\\w06_labels.csv"
+    },
+    {
+      "id": "w07",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w07\\w07_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w07\\w07_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w07\\w07_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w07\\w07_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w07\\w07_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w07\\w07_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w07\\w07_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w07\\w07_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w07\\w07_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          236267,
+          5
+        ],
+        "sw_l_gyr": [
+          236259,
+          5
+        ],
+        "sw_r_acc": [
+          246265,
+          5
+        ],
+        "sw_r_gyr": [
+          246265,
+          5
+        ],
+        "sp_r_acc": [
+          489543,
+          5
+        ],
+        "sp_r_gyr": [
+          489543,
+          5
+        ],
+        "eb_l_acc": [
+          204735,
+          5
+        ],
+        "eb_l_gyr": [
+          204735,
+          5
+        ],
+        "pose_3d": [
+          3,
+          70556,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w07\\w07_labels.csv"
+    },
+    {
+      "id": "w08",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w08\\w08_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w08\\w08_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w08\\w08_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w08\\w08_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w08\\w08_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w08\\w08_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w08\\w08_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w08\\w08_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w08\\w08_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          199181,
+          5
+        ],
+        "sw_l_gyr": [
+          199181,
+          5
+        ],
+        "sw_r_acc": [
+          200258,
+          5
+        ],
+        "sw_r_gyr": [
+          200247,
+          5
+        ],
+        "sp_r_acc": [
+          410007,
+          5
+        ],
+        "sp_r_gyr": [
+          410009,
+          5
+        ],
+        "eb_l_acc": [
+          162606,
+          5
+        ],
+        "eb_l_gyr": [
+          162606,
+          5
+        ],
+        "pose_3d": [
+          3,
+          57193,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w08\\w08_labels.csv"
+    },
+    {
+      "id": "w09",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w09\\w09_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w09\\w09_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w09\\w09_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w09\\w09_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w09\\w09_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w09\\w09_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w09\\w09_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w09\\w09_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w09\\w09_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          363862,
+          5
+        ],
+        "sw_l_gyr": [
+          363862,
+          5
+        ],
+        "sw_r_acc": [
+          367311,
+          5
+        ],
+        "sw_r_gyr": [
+          367311,
+          5
+        ],
+        "sp_r_acc": [
+          732657,
+          5
+        ],
+        "sp_r_gyr": [
+          732657,
+          5
+        ],
+        "eb_l_acc": [
+          312247,
+          5
+        ],
+        "eb_l_gyr": [
+          312247,
+          5
+        ],
+        "pose_3d": [
+          3,
+          104797,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w09\\w09_labels.csv"
+    },
+    {
+      "id": "w10",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w10\\w10_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w10\\w10_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w10\\w10_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w10\\w10_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w10\\w10_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w10\\w10_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w10\\w10_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w10\\w10_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w10\\w10_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          269129,
+          5
+        ],
+        "sw_l_gyr": [
+          269129,
+          5
+        ],
+        "sw_r_acc": [
+          271686,
+          5
+        ],
+        "sw_r_gyr": [
+          271686,
+          5
+        ],
+        "sp_r_acc": [
+          564418,
+          5
+        ],
+        "sp_r_gyr": [
+          564418,
+          5
+        ],
+        "eb_l_acc": [
+          224665,
+          5
+        ],
+        "eb_l_gyr": [
+          224665,
+          5
+        ],
+        "pose_3d": [
+          3,
+          76926,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w10\\w10_labels.csv"
+    },
+    {
+      "id": "w11",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w11\\w11_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w11\\w11_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w11\\w11_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w11\\w11_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w11\\w11_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w11\\w11_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w11\\w11_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w11\\w11_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w11\\w11_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          215305,
+          5
+        ],
+        "sw_l_gyr": [
+          215305,
+          5
+        ],
+        "sw_r_acc": [
+          217347,
+          5
+        ],
+        "sw_r_gyr": [
+          217347,
+          5
+        ],
+        "sp_r_acc": [
+          434274,
+          5
+        ],
+        "sp_r_gyr": [
+          434274,
+          5
+        ],
+        "eb_l_acc": [
+          175895,
+          5
+        ],
+        "eb_l_gyr": [
+          175895,
+          5
+        ],
+        "pose_3d": [
+          3,
+          61989,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w11\\w11_labels.csv"
+    },
+    {
+      "id": "w12",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w12\\w12_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w12\\w12_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w12\\w12_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w12\\w12_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w12\\w12_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w12\\w12_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w12\\w12_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w12\\w12_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w12\\w12_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          233290,
+          5
+        ],
+        "sw_l_gyr": [
+          233290,
+          5
+        ],
+        "sw_r_acc": [
+          235509,
+          5
+        ],
+        "sw_r_gyr": [
+          235509,
+          5
+        ],
+        "sp_r_acc": [
+          468529,
+          5
+        ],
+        "sp_r_gyr": [
+          468529,
+          5
+        ],
+        "eb_l_acc": [
+          202129,
+          5
+        ],
+        "eb_l_gyr": [
+          202129,
+          5
+        ],
+        "pose_3d": [
+          3,
+          67787,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w12\\w12_labels.csv"
+    },
+    {
+      "id": "w13",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w13\\w13_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w13\\w13_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w13\\w13_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w13\\w13_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w13\\w13_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w13\\w13_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w13\\w13_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w13\\w13_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w13\\w13_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          271680,
+          5
+        ],
+        "sw_l_gyr": [
+          271680,
+          5
+        ],
+        "sw_r_acc": [
+          274251,
+          5
+        ],
+        "sw_r_gyr": [
+          274251,
+          5
+        ],
+        "sp_r_acc": [
+          547319,
+          5
+        ],
+        "sp_r_gyr": [
+          547319,
+          5
+        ],
+        "eb_l_acc": [
+          230235,
+          5
+        ],
+        "eb_l_gyr": [
+          230235,
+          5
+        ],
+        "pose_3d": [
+          3,
+          68561,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w13\\w13_labels.csv"
+    },
+    {
+      "id": "w14",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w14\\w14_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w14\\w14_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w14\\w14_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w14\\w14_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w14\\w14_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w14\\w14_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w14\\w14_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w14\\w14_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w14\\w14_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          166859,
+          5
+        ],
+        "sw_l_gyr": [
+          166859,
+          5
+        ],
+        "sw_r_acc": [
+          168444,
+          5
+        ],
+        "sw_r_gyr": [
+          168444,
+          5
+        ],
+        "sp_r_acc": [
+          345247,
+          5
+        ],
+        "sp_r_gyr": [
+          345247,
+          5
+        ],
+        "eb_l_acc": [
+          134106,
+          5
+        ],
+        "eb_l_gyr": [
+          134106,
+          5
+        ],
+        "pose_3d": [
+          3,
+          47997,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w14\\w14_labels.csv"
+    },
+    {
+      "id": "w15",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w15\\w15_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w15\\w15_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w15\\w15_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w15\\w15_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w15\\w15_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w15\\w15_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w15\\w15_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w15\\w15_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w15\\w15_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          196385,
+          5
+        ],
+        "sw_l_gyr": [
+          196385,
+          5
+        ],
+        "sw_r_acc": [
+          198249,
+          5
+        ],
+        "sw_r_gyr": [
+          198249,
+          5
+        ],
+        "sp_r_acc": [
+          405131,
+          5
+        ],
+        "sp_r_gyr": [
+          405129,
+          5
+        ],
+        "eb_l_acc": [
+          161522,
+          5
+        ],
+        "eb_l_gyr": [
+          161522,
+          5
+        ],
+        "pose_3d": [
+          3,
+          56703,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w15\\w15_labels.csv"
+    },
+    {
+      "id": "w16",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w16\\w16_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w16\\w16_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w16\\w16_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w16\\w16_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w16\\w16_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w16\\w16_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w16\\w16_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w16\\w16_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w16\\w16_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          266156,
+          5
+        ],
+        "sw_l_gyr": [
+          266155,
+          5
+        ],
+        "sw_r_acc": [
+          268682,
+          5
+        ],
+        "sw_r_gyr": [
+          268682,
+          5
+        ],
+        "sp_r_acc": [
+          542151,
+          5
+        ],
+        "sp_r_gyr": [
+          542150,
+          5
+        ],
+        "eb_l_acc": [
+          253344,
+          5
+        ],
+        "eb_l_gyr": [
+          253344,
+          5
+        ],
+        "pose_3d": [
+          3,
+          77491,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w16\\w16_labels.csv"
+    },
+    {
+      "id": "w17",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w17\\w17_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w17\\w17_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w17\\w17_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w17\\w17_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w17\\w17_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w17\\w17_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w17\\w17_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w17\\w17_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w17\\w17_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          222917,
+          5
+        ],
+        "sw_l_gyr": [
+          222917,
+          5
+        ],
+        "sw_r_acc": [
+          225032,
+          5
+        ],
+        "sw_r_gyr": [
+          225032,
+          5
+        ],
+        "sp_r_acc": [
+          466073,
+          5
+        ],
+        "sp_r_gyr": [
+          466073,
+          5
+        ],
+        "eb_l_acc": [
+          142133,
+          5
+        ],
+        "eb_l_gyr": [
+          142133,
+          5
+        ],
+        "pose_3d": [
+          3,
+          64927,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w17\\w17_labels.csv"
+    },
+    {
+      "id": "w18",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w18\\w18_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w18\\w18_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w18\\w18_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w18\\w18_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w18\\w18_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w18\\w18_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w18\\w18_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w18\\w18_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w18\\w18_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          412860,
+          5
+        ],
+        "sw_l_gyr": [
+          412860,
+          5
+        ],
+        "sw_r_acc": [
+          416780,
+          5
+        ],
+        "sw_r_gyr": [
+          416780,
+          5
+        ],
+        "sp_r_acc": [
+          842866,
+          5
+        ],
+        "sp_r_gyr": [
+          842866,
+          5
+        ],
+        "eb_l_acc": [
+          392554,
+          5
+        ],
+        "eb_l_gyr": [
+          392554,
+          5
+        ],
+        "pose_3d": [
+          3,
+          120252,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w18\\w18_labels.csv"
+    },
+    {
+      "id": "w19",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w19\\w19_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w19\\w19_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w19\\w19_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w19\\w19_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w19\\w19_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w19\\w19_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w19\\w19_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w19\\w19_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w19\\w19_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          177577,
+          5
+        ],
+        "sw_l_gyr": [
+          177577,
+          5
+        ],
+        "sw_r_acc": [
+          179263,
+          5
+        ],
+        "sw_r_gyr": [
+          179263,
+          5
+        ],
+        "sp_r_acc": [
+          365571,
+          5
+        ],
+        "sp_r_gyr": [
+          365571,
+          5
+        ],
+        "eb_l_acc": [
+          137448,
+          5
+        ],
+        "eb_l_gyr": [
+          137448,
+          5
+        ],
+        "pose_3d": [
+          3,
+          51561,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w19\\w19_labels.csv"
+    },
+    {
+      "id": "w20",
+      "modalities": {
+        "sw_l_acc": "mm-fit\\w20\\w20_sw_l_acc.npy",
+        "sw_l_gyr": "mm-fit\\w20\\w20_sw_l_gyr.npy",
+        "sw_r_acc": "mm-fit\\w20\\w20_sw_r_acc.npy",
+        "sw_r_gyr": "mm-fit\\w20\\w20_sw_r_gyr.npy",
+        "sp_r_acc": "mm-fit\\w20\\w20_sp_r_acc.npy",
+        "sp_r_gyr": "mm-fit\\w20\\w20_sp_r_gyr.npy",
+        "eb_l_acc": "mm-fit\\w20\\w20_eb_l_acc.npy",
+        "eb_l_gyr": "mm-fit\\w20\\w20_eb_l_gyr.npy",
+        "pose_3d": "mm-fit\\w20\\w20_pose_3d.npy"
+      },
+      "shapes": {
+        "sw_l_acc": [
+          320278,
+          5
+        ],
+        "sw_l_gyr": [
+          320277,
+          5
+        ],
+        "sw_r_acc": [
+          323314,
+          5
+        ],
+        "sw_r_gyr": [
+          323314,
+          5
+        ],
+        "sp_r_acc": [
+          659777,
+          5
+        ],
+        "sp_r_gyr": [
+          659777,
+          5
+        ],
+        "eb_l_acc": [
+          185158,
+          5
+        ],
+        "eb_l_gyr": [
+          185158,
+          5
+        ],
+        "pose_3d": [
+          3,
+          93282,
+          18
+        ]
+      },
+      "labels": "mm-fit\\w20\\w20_labels.csv"
+    }
+  ]
+}
